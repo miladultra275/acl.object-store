@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>15</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="OmidBank.Common" Version="0.0.21" />
+    <PackageReference Include="OmidBank.Services.ObjectStore" Version="0.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Core\OmidBank.Acl.ObjectStore.Core.ApplicationService\OmidBank.Acl.ObjectStore.Core.ApplicationService.csproj" />
+  </ItemGroup>
+
+</Project>

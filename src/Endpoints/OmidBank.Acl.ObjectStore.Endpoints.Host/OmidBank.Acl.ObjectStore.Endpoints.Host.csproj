@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <LangVersion>15</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.12" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.12" />
+    <PackageReference Include="OmidBank.Common" Version="0.0.21" />
+    <PackageReference Include="Scalar.AspNetCore" Version="2.18.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Infrastructure\OmidBank.Acl.ObjectStore.Infrastructure.InversionOfControl\OmidBank.Acl.ObjectStore.Infrastructure.InversionOfControl.csproj" />
+    <ProjectReference Include="..\OmidBank.Acl.ObjectStore.Endpoints.WebApi\OmidBank.Acl.ObjectStore.Endpoints.WebApi.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>15</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AWSSDK.S3" Version="3.7.410.12" />
+    <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="10.0.12" />
+    <PackageReference Include="OmidBank.Common" Version="0.0.21" />
+    <PackageReference Include="OmidBank.Services.ObjectStore" Version="0.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Core\OmidBank.Acl.ObjectStore.Core.Contracts\OmidBank.Acl.ObjectStore.Core.Contracts.csproj" />
+    <ProjectReference Include="..\..\..\Core\OmidBank.Acl.ObjectStore.Core.Domain\OmidBank.Acl.ObjectStore.Core.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,12 @@
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.deps.json
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.dll
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.pdb
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.csproj.AssemblyReference.cache
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.AssemblyInfoInputs.cache
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.AssemblyInfo.cs
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.csproj.CoreCompileInputs.cache
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.dll
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Release\net10.0\refint\OmidBank.Acl.ObjectStore.Core.Contracts.dll
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.pdb
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Release\net10.0\ref\OmidBank.Acl.ObjectStore.Core.Contracts.dll

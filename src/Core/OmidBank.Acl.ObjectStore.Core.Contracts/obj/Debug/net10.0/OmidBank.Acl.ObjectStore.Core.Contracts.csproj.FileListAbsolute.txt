@@ -1,0 +1,15 @@
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\bin\Debug\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.deps.json
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\bin\Debug\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.dll
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\bin\Debug\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.pdb
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\bin\Debug\net10.0\OmidBank.Acl.ObjectStore.Core.Domain.dll
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\bin\Debug\net10.0\OmidBank.Acl.ObjectStore.Core.Domain.pdb
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Debug\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.csproj.AssemblyReference.cache
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Debug\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Debug\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.AssemblyInfoInputs.cache
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Debug\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.AssemblyInfo.cs
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Debug\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.csproj.CoreCompileInputs.cache
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Debug\net10.0\OmidBank.7CCE9D3E.Up2Date
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Debug\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.dll
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Debug\net10.0\refint\OmidBank.Acl.ObjectStore.Core.Contracts.dll
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Debug\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.pdb
+D:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Core\OmidBank.Acl.ObjectStore.Core.Contracts\obj\Debug\net10.0\ref\OmidBank.Acl.ObjectStore.Core.Contracts.dll

@@ -1,0 +1,17 @@
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Endpoints.WebApi.deps.json
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Endpoints.WebApi.dll
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Endpoints.WebApi.pdb
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Core.ApplicationService.dll
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.dll
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Core.ApplicationService.pdb
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.pdb
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Endpoints.WebApi.csproj.AssemblyReference.cache
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Endpoints.WebApi.GeneratedMSBuildEditorConfig.editorconfig
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Endpoints.WebApi.AssemblyInfoInputs.cache
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Endpoints.WebApi.AssemblyInfo.cs
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Endpoints.WebApi.csproj.CoreCompileInputs.cache
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\obj\Release\net10.0\OmidBank.7172E31D.Up2Date
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Endpoints.WebApi.dll
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\obj\Release\net10.0\refint\OmidBank.Acl.ObjectStore.Endpoints.WebApi.dll
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Endpoints.WebApi.pdb
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Endpoints\OmidBank.Acl.ObjectStore.Endpoints.WebApi\obj\Release\net10.0\ref\OmidBank.Acl.ObjectStore.Endpoints.WebApi.dll

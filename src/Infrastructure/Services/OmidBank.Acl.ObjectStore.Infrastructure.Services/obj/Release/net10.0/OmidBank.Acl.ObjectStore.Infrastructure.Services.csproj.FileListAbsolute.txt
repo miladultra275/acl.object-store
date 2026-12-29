@@ -1,0 +1,15 @@
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Infrastructure.Services.deps.json
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Infrastructure.Services.dll
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Infrastructure.Services.pdb
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.dll
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\bin\Release\net10.0\OmidBank.Acl.ObjectStore.Core.Contracts.pdb
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Infrastructure.Services.csproj.AssemblyReference.cache
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Infrastructure.Services.GeneratedMSBuildEditorConfig.editorconfig
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Infrastructure.Services.AssemblyInfoInputs.cache
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Infrastructure.Services.AssemblyInfo.cs
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Infrastructure.Services.csproj.CoreCompileInputs.cache
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\obj\Release\net10.0\OmidBank.3076DFC3.Up2Date
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Infrastructure.Services.dll
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\obj\Release\net10.0\refint\OmidBank.Acl.ObjectStore.Infrastructure.Services.dll
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\obj\Release\net10.0\OmidBank.Acl.ObjectStore.Infrastructure.Services.pdb
+d:\OmidBoom\Backend\OmidBank.Acl.ObjectStore\src\Infrastructure\Services\OmidBank.Acl.ObjectStore.Infrastructure.Services\obj\Release\net10.0\ref\OmidBank.Acl.ObjectStore.Infrastructure.Services.dll
